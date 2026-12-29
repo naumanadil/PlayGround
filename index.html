@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#111c36" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23fb806d'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-size='30' fill='white'%3E%E2%9C%B3%3C/text%3E%3C/svg%3E" />
+  <title>Skyline Skip — a tiny city adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Skyline Skip home"><span class="brand-mark">✳</span><span>little arcade<span class="brand-dot">.</span></span></a>
+      <div class="top-note"><span class="live-dot"></span> A pocket-sized city adventure</div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound" title="Toggle sound"><span id="soundIcon">♫</span></button>
+    </header>
+    <section class="game-wrap" aria-label="Skyline Skip game">
+      <div class="game-heading"><div><span class="eyebrow">ENDLESS FLIGHT NO. 01</span><h1>Skyline <span>Skip</span></h1></div><div class="best-score"><span>PERSONAL BEST</span><b id="bestScore">00</b></div></div>
+      <div class="game-frame" id="gameFrame">
+        <canvas id="game" aria-label="Fly between city buildings"></canvas>
+        <div class="hud"><div class="hud-pill"><span class="hud-dot"></span><span id="statusText">READY WHEN YOU ARE</span></div><div class="score-box"><span>SCORE</span><strong id="score">00</strong></div></div>
+        <div class="overlay" id="overlay">
+          <div class="intro-card" id="introCard">
+            <div class="sun-stamp">☼</div>
+            <p class="card-kicker">A little lift goes a long way</p>
+            <h2>Catch a breeze.<br><span>Miss the rooftops.</span></h2>
+            <p class="card-copy">Tap or press space to flap your way through the city. How far can you go?</p>
+            <button class="play-button" id="playBtn">Take flight <span>↗</span></button>
+            <div class="key-hint"><kbd>SPACE</kbd><span>or tap anywhere</span></div>
+          </div>
+          <div class="result-card hidden" id="resultCard"><div class="result-icon">✦</div><p class="card-kicker" id="resultKicker">WELL, THAT WAS A FLIGHT</p><h2 id="resultTitle">So close!</h2><p class="card-copy">You weaved through <b id="finalScore">0</b> buildings.</p><button class="play-button" id="retryBtn">One more flight <span>↗</span></button><div class="key-hint"><kbd>SPACE</kbd><span>to try again</span></div></div>
+          <div class="tap-hint hidden" id="tapHint"><span class="tap-ring">↑</span><span>tap to flap</span></div>
+        </div>
+        <div class="frame-caption"><span>THE CITY IS YOURS</span><span>✳ &nbsp; MADE FOR DAYDREAMING</span></div>
+      </div>
+      <footer class="game-footer"><div class="instruction"><span class="instruction-icon">↑</span><span><b>FLAP</b><small>Tap or press space</small></span></div><div class="footer-divider"></div><div class="instruction"><span class="instruction-icon wind">〰</span><span><b>WEAVE</b><small>Find your own rhythm</small></span></div><div class="footer-tip">A tiny game for your coffee break <span>☕</span></div></footer>
+    </section>
+    <div class="page-bottom"><span>AN AFTERNOON IN THE CLOUDS</span><span>BUILT FOR THE JOY OF PLAYING</span></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
